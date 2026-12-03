@@ -6,7 +6,7 @@
 - **Prioridad:** should
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RB-01
 - **Restricciones:** declarar versión mínima.
 

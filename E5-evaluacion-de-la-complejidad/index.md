@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** M
 - **Etapa:** 3–4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Contenido:** RNF-02 · RNF-03
 
 **Relación con los objetivos específicos**

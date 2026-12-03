@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RNF-01, RNF-02
 - **Restricciones:** plataforma real en operación.
 

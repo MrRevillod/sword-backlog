@@ -6,7 +6,7 @@
 - **Prioridad:** could
 - **Esfuerzo:** S
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RF-06
 - **Restricciones:** rutas declaradas.
 

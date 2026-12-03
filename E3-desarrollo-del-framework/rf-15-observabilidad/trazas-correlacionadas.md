@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-15 (could)
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-15 Observabilidad
 - **Restricciones:** correlación por identificador de solicitud.
 

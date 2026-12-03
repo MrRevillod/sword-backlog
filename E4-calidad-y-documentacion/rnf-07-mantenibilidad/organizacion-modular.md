@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-07 (should)
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-07 Mantenibilidad
 - **Restricciones:** responsabilidades separadas.
 

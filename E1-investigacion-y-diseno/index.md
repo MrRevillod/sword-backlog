@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** L
 - **Etapa:** 1–2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Contenido:** G-01 Investigación · G-02 Diseño de la arquitectura de Sword
 
 **Relación con los objetivos específicos**

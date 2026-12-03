@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RF-02
 - **Restricciones:** el framework no reemplaza las bibliotecas.
 

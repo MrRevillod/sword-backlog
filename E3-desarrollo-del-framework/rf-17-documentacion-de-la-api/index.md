@@ -6,7 +6,7 @@
 - **Prioridad:** could
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RF-06
 - **Restricciones:** declarada desde la configuración.
 

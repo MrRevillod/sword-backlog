@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-13 (should)
 - **Esfuerzo:** S
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-13 Validación declarativa
 - **Restricciones:** detrás de feature.
 

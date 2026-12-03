@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-04 (must)
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-04 Extensibilidad
 - **Restricciones:** caso verificable.
 

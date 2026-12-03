@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-05 (must)
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-05 Seguridad de memoria y concurrencia
 - **Restricciones:** cualquier uso debe justificarse.
 

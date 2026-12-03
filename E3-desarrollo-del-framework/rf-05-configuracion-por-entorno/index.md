@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RF-04
 - **Restricciones:** mismo código para todos los entornos.
 

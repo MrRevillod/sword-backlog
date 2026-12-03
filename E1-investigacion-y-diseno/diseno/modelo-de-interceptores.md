@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** pendiente
+- **Estado:** hecho
 - **Pertenece a:** G-02 Diseño de la arquitectura de Sword
 - **Restricciones:** tipados por transporte.
 - **Label:** planificación

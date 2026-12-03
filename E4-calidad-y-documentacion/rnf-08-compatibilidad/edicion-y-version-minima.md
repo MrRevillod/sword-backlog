@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-08 (should)
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-08 Compatibilidad
 - **Restricciones:** coherente con el código.
 

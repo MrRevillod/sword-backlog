@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-01 (must)
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-01 Rendimiento
 - **Restricciones:** diez repeticiones por escenario.
 

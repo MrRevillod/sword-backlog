@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-16 (could)
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-16 Caché de respuestas con Redis
 - **Restricciones:** requiere Redis.
 

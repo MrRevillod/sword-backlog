@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-11 (should)
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-11 Respuestas y errores estandarizados
 - **Restricciones:** formato fijo.
 

@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-01 (must)
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-01 Organización modular
 - **Restricciones:** reproducible.
 

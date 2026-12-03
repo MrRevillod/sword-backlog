@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-19 (could)
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-19 Generación de proyectos y componentes
 - **Restricciones:** plantilla reproducible.
 

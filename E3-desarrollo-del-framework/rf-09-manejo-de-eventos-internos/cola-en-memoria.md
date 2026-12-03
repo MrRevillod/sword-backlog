@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-09 (should)
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-09 Manejo de eventos internos
 - **Restricciones:** cola acotada.
 

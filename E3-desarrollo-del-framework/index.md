@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** L
 - **Etapa:** 2–4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Contenido:** RF-01 … RF-20
 
 **Relación con los objetivos específicos**

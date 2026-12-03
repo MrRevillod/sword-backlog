@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-04 (must)
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-04 Configuración declarativa y tipada
 - **Restricciones:** archivo obligatorio.
 

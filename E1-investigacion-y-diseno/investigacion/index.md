@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** L
 - **Etapa:** 1–2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Label:** planificación
 - **Tareas:** Revisión bibliográfica · Análisis de alternativas existentes · Diseño del instrumento de encuesta · Distribución y recolección · Análisis de resultados de la encuesta
 

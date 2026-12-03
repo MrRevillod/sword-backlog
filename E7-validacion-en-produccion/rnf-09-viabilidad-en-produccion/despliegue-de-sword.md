@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-09 (must)
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-09 Viabilidad en producción
 - **Restricciones:** reversibilidad del despliegue.
 

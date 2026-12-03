@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-03 (could)
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-03 Integraciones de uso frecuente
 - **Restricciones:** reutilizar el modelo de módulos y proveedores.
 

@@ -6,7 +6,7 @@
 - **Prioridad:** could
 - **Esfuerzo:** L
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RF-01
 - **Restricciones:** plantillas reproducibles.
 

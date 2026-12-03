@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-01 (must)
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-01 Rendimiento
 - **Restricciones:** ambas variantes con el mismo perfil.
 

@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-05 (must)
 - **Esfuerzo:** S
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-05 Configuración por entorno
 - **Restricciones:** un valor inválido debe fallar claro.
 

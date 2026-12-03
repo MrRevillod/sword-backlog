@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** L
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Label:** planificación
 - **Tareas:** Planificación del diseño · Diseño de la arquitectura de crates · Diseño del modelo de composición común · Diseño del contenedor de dependencias y el estado · Diseño del modelo de configuración · Diseño del modelo de errores y respuestas · Diseño del modelo de interceptores y capas · Diseño del modelo de observabilidad · Confección de los diagramas de arquitectura
 

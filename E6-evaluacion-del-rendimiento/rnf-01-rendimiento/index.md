@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** L
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RNF-02
 - **Restricciones:** equivalencia funcional entre variantes.
 

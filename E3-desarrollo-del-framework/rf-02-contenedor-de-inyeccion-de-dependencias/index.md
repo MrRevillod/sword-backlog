@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** L
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RB-03
 - **Restricciones:** la construcción se declara, no se programa.
 

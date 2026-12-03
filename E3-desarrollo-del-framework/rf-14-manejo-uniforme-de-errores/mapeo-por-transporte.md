@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-14 (should)
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-14 Manejo uniforme de errores
 - **Restricciones:** un error de dominio, varias salidas.
 

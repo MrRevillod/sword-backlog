@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-08 (should)
 - **Esfuerzo:** S
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-08 Soporte Socket.IO
 - **Restricciones:** confirmación por evento.
 

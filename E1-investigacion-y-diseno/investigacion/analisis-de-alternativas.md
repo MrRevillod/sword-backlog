@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** M
 - **Etapa:** 1
-- **Estado:** pendiente
+- **Estado:** hecho
 - **Pertenece a:** G-01 Investigación
 - **Restricciones:** comparar con versiones publicadas.
 - **Label:** planificación

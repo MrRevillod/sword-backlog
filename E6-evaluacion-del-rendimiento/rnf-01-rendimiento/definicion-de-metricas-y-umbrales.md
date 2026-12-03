@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-01 (must)
 - **Esfuerzo:** S
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-01 Rendimiento
 - **Restricciones:** umbrales definidos antes de medir.
 

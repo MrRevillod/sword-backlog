@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-06 (should)
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-06 Documentación completa y reproducible
 - **Restricciones:** ejemplos ejecutables.
 

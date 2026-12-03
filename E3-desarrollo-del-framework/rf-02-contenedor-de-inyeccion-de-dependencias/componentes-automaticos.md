@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-02 (must)
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-02 Contenedor de inyección de dependencias
 - **Restricciones:** por valor para `T`, por `Arc<T>` para compartidos.
 

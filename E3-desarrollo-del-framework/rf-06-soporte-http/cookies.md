@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-06 (must)
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-06 Soporte HTTP
 - **Restricciones:** cookies firmadas y privadas seguras.
 

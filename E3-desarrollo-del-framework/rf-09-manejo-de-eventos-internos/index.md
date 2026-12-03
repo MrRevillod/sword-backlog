@@ -6,7 +6,7 @@
 - **Prioridad:** should
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RF-01, RF-02
 - **Restricciones:** apagado ordenado.
 

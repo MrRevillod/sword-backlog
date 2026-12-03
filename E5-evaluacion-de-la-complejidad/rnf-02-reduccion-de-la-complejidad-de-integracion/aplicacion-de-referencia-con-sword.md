@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-02 (must)
 - **Esfuerzo:** L
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-02 Reducción de la complejidad de integración
 - **Restricciones:** funcionalmente equivalente a la variante directa.
 

@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RB-04
 - **Restricciones:** validación al arrancar.
 

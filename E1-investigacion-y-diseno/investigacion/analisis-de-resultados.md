@@ -6,7 +6,7 @@
 - **Prioridad:** must
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** G-01 Investigación
 - **Restricciones:** presentar resultados de forma agregada y anónima.
 - **Label:** planificación

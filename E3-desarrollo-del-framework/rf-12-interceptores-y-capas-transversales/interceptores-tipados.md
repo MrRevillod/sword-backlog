@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-12 (should)
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-12 Interceptores y capas transversales
 - **Restricciones:** por transporte.
 

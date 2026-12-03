@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-07 (should)
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-07 Soporte gRPC
 - **Restricciones:** contrato Protobuf compilado.
 

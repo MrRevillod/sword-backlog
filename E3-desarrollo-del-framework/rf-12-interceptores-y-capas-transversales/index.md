@@ -6,7 +6,7 @@
 - **Prioridad:** should
 - **Esfuerzo:** M
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Depende de:** RF-06
 - **Restricciones:** tipados por transporte.
 

@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RNF-03 (must)
 - **Esfuerzo:** M
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RNF-03 Usabilidad percibida
 - **Restricciones:** registrar experiencia previa y alcance.
 

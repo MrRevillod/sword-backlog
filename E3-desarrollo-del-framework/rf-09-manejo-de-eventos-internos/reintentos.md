@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-09 (should)
 - **Esfuerzo:** S
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-09 Manejo de eventos internos
 - **Restricciones:** número de reintentos y espera configurables.
 

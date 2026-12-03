@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-20 (should)
 - **Esfuerzo:** M
 - **Etapa:** 2
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-20 Documentación y ejemplos
 - **Restricciones:** dos idiomas.
 

@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-14 (should)
 - **Esfuerzo:** S
 - **Etapa:** 3
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-14 Manejo uniforme de errores
 - **Restricciones:** la conversión se declara junto al error.
 

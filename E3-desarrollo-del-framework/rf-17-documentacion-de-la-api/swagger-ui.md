@@ -6,7 +6,7 @@
 - **Prioridad:** heredada de RF-17 (could)
 - **Esfuerzo:** S
 - **Etapa:** 4
-- **Estado:** en-progreso
+- **Estado:** hecho
 - **Pertenece a:** RF-17 Documentación de la API
 - **Restricciones:** detrás de feature.
 
